@@ -1,0 +1,6 @@
+# Local Python environment
+.venv/
+
+# Raw source data must remain local
+data/raw/
+

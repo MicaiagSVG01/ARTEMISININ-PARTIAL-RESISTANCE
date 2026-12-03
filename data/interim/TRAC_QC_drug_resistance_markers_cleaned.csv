@@ -1,0 +1,1022 @@
+Sample,crt_76[K],crt_72-76[CVMNK],dhfr_51[N],dhfr_59[C],dhfr_108[S],dhfr_164[I],dhps_437[G],dhps_540[K],dhps_581[A],dhps_613[A],kelch13_349-726_ns_changes,mdr1_dup_call,mdr1_breakpoint,pm2_dup_call,pm2_breakpoint,K13_mutation_present,K13_status
+PD0459-Cx,T,CVIET,I,R,N,L,G,E,G,A,N458Y,1,PfMDR1_dup_03,-1,PfPlasmepsin_1,True,K13 mutation present
+PD0460-C,T,CVIET,I,R,N,"L,I","G,A","E,K","G,A",A,,0,,0,,False,Wild-type / no ns change
+PD0461-C,T,CVIET,I,R,N,L,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+PD0462-C,T,CVIET,I,R,N,L,G,E,G,A,A675V,1,PfMDR1_dup_07,0,,True,K13 mutation present
+PD0464-C,T,CVIET,I,R,N,"L,I",G,E,G,A,"n458y,g538v*",1,PfMDR1_dup_03,0,,True,K13 mutation present
+PD0466-C,T,CVIET,I,R,N,L,G,E,G,A,"r561h,g538v*",1,PfMDR1_dup_07,0,,True,K13 mutation present
+PD0467-C,T,CVIET,I,R,N,L,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+PD0469-C,T,CVIET,I,R,N,L,G,"N,E*",G,A,,1,PfMDR1_dup_03,0,,False,Wild-type / no ns change
+PD0470-C,T,CVIET,I,R,N,L,G,N,G,A,G538V,0,,0,,True,K13 mutation present
+PD0471-C,T,CVIET,I,R,N,L,G,E,A,A,A675V,0,,0,,True,K13 mutation present
+PD0472-C,T,CVIET,I,R,N,L,G,E,G,A,,1,PfMDR1_dup_07,0,,False,Wild-type / no ns change
+PD0473-C,T,CVIET,I,R,N,L,G,E,G,A,C580Y,1,PfMDR1_dup_04,0,,True,K13 mutation present
+PD0474-C,T,CVIET,I,R,N,L,G,E,G,A,,0,,0,,False,Wild-type / no ns change
+PD0475-C,T,CVIET,I,R,N,L,G,E,G,A,,1,PfMDR1_dup_07,0,,False,Wild-type / no ns change
+PD0476-C,T,CVIET,I,R,N,L,G,E,G,A,,1,PfMDR1_dup_05,0,,False,Wild-type / no ns change
+PD0477-C,T,CVIET,I,R,N,L,G,E,G,A,C580Y,1,PfMDR1_dup_04,0,,True,K13 mutation present
+PD0478-C,T,CVIET,I,R,N,I,G,E,A,A,P441L,0,,0,,True,K13 mutation present
+PD0480-C,T,CVIET,I,R,N,L,G,E,G,A,A675V,0,,0,,True,K13 mutation present
+PD0481-C,T,CVIET,I,R,N,L,G,E,G,A,R561H,1,PfMDR1_dup_07,0,,True,K13 mutation present
+PD0482-C,T,CVIET,I,R,N,L,G,E,G,A,c580y,1,PfMDR1_dup_07,0,,True,K13 mutation present
+PD0483-C,T,CVIET,I,R,N,L,G,E,G,A,,1,PfMDR1_dup_07,0,,False,Wild-type / no ns change
+PD0484-C,T,CVIET,I,R,N,L,G,E,G,A,c580y,1,PfMDR1_dup_07,0,,True,K13 mutation present
+PD0485-C,T,CVIET,I,R,N,L,G,E,G,A,c580y,1,PfMDR1_dup_07,0,,True,K13 mutation present
+PD0487-C,T,CVIET,I,R,N,L,G,E,G,A,G538V,0,,0,,True,K13 mutation present
+PD0488-C,T,CVIET,I,R,N,L,G,E,G,A,,0,,0,,False,Wild-type / no ns change
+PD0489-C,T,CVIET,I,R,N,L,G,E,"A,G",A,,1,PfMDR1_dup_07,0,,False,Wild-type / no ns change
+PD0490-C,T,CVIET,I,R,N,L,G,N,G,A,,0,,0,,False,Wild-type / no ns change
+PD0491-C,T,CVIET,I,R,N,L,G,E,G,A,p441l,1,PfMDR1_dup_07,0,,True,K13 mutation present
+PD0492-C,T,CVIET,I,R,N,"L,I",G,E,G,A,a675v,1,PfMDR1_dup_05,0,,True,K13 mutation present
+PD0493-C,T,CVIET,I,R,N,L,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+PD0494-C,T,CVIET,I,R,N,L,G,E,G,A,,1,PfMDR1_dup_07,0,,False,Wild-type / no ns change
+PD0495-C,T,CVIET,I,R,N,L,G,E,G,A,R561H,1,PfMDR1_dup_07,0,,True,K13 mutation present
+PD0496-C,T,CVIET,I,R,N,L,G,E,G,A,C580Y,1,PfMDR1_dup_07,0,,True,K13 mutation present
+PD0497-C,T,CVIET,N,R,N,L,G,E,A,A,A675V,1,PfMDR1_dup_07,0,,True,K13 mutation present
+PD0498-C,T,CVIET,I,R,N,I,G,E,A,A,R539T,1,PfMDR1_dup_06,0,,True,K13 mutation present
+PD0499-C,T,CVIET,I,R,N,I,G,"E,N*","A,G",A,C580Y,1,PfMDR1_dup_13,0,,True,K13 mutation present
+PD0500-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,0,,0,,True,K13 mutation present
+PD0501-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,0,PfMDR1_dup_04,0,,True,K13 mutation present
+PD0502-C,T,CVIET,I,R,N,I,G,E,A,A,R539T,1,PfMDR1_dup_06,0,,True,K13 mutation present
+PD0503-C,T,CVIET,I,R,N,I,G,E,G,A,P574L,1,PfMDR1_dup_15,0,,True,K13 mutation present
+PD0504-C,T,CVIET,I,R,N,L,G,E,A,A,C580Y,0,,0,,True,K13 mutation present
+PD0505-C,T,CVIET,I,R,N,L,G,E,A,A,C580Y,0,,0,,True,K13 mutation present
+PD0506-C,T,CVIET,I,R,N,L,G,E,A,A,C580Y,0,,0,,True,K13 mutation present
+PD0507-C,T,CVIET,I,R,N,L,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+PD0508-C,T,CVIET,I,R,N,L,G,E,A,A,C580Y,0,,0,,True,K13 mutation present
+PD0509-Cx2,T,CVIET,I,R,N,L,G,E,A,A,C580Y,0,,0,,True,K13 mutation present
+PD0510-C,T,CVIET,I,R,N,L,G,E,G,A,P574L,0,,0,,True,K13 mutation present
+PD0511-C,T,CVIET,I,R,N,L,G,E,G,A,,1,PfMDR1_dup_07,0,,False,Wild-type / no ns change
+PD0512-C,T,CVIET,I,R,N,L,G,E,G,A,A675V,1,PfMDR1_dup_03,0,,True,K13 mutation present
+PD0513-C,T,CVIET,I,R,N,L,G,E,G,A,A675V,0,,0,,True,K13 mutation present
+PD0514-C,T,CVIET,I,R,N,L,G,N,G,A,A481V,1,PfMDR1_dup_04,0,,True,K13 mutation present
+PD0515-C,T,CVIET,I,R,N,L,G,E,G,A,C580Y,1,PfMDR1_dup_07,0,,True,K13 mutation present
+PD0516-C,T,CVIET,I,R,N,L,G,E,G,A,C580Y,1,PfMDR1_dup_05,0,,True,K13 mutation present
+PD0517-C,T,CVIET,I,R,N,L,G,"E,N*",G,A,c580y,1,PfMDR1_dup_07,0,,True,K13 mutation present
+PD0518-C,T,CVIET,I,R,N,L,G,E,G,A,G538V,1,PfMDR1_dup_03,0,,True,K13 mutation present
+PD0519-C,T,CVIET,I,R,N,L,G,E,G,A,c580y,1,PfMDR1_dup_07,0,,True,K13 mutation present
+PD0520-C,T,CVIET,I,R,N,L,G,E,G,A,C580Y,1,PfMDR1_dup_04,0,,True,K13 mutation present
+PD0521-C,T,CVIET,I,R,N,I,G,E,A,A,F446I,0,,0,,True,K13 mutation present
+PD0522-C,T,CVIET,I,R,N,L,G,E,G,A,A675V,1,PfMDR1_dup_22,0,,True,K13 mutation present
+PD0523-C,T,CVIET,I,R,N,I,G,E,A,A,F446I,0,,0,,True,K13 mutation present
+PD0524-C,T,CVIET,I,R,N,L,G,E,G,A,,0,,0,,False,Wild-type / no ns change
+PD0525-C,T,CVIET,I,R,N,I,G,E,G,A,N458Y,1,PfMDR1_dup_03,0,,True,K13 mutation present
+PD0526-C,T,CVIET,I,R,N,L,G,E,G,A,c580y,1,PfMDR1_dup_07,0,,True,K13 mutation present
+PD0527-C,T,CVIET,I,R,N,L,G,E,G,A,G538V,1,PfMDR1_dup_03,0,,True,K13 mutation present
+PD0528-C,T,CVIET,I,R,N,I,G,E,A,A,P553L,0,,0,,True,K13 mutation present
+PD0529-C,T,CVIET,I,R,N,L,G,E,G,A,A675V,1,PfMDR1_dup_07,0,,True,K13 mutation present
+PD0530-C,T,CVIET,I,R,N,L,G,E,G,A,G538V,0,,0,,True,K13 mutation present
+PD0531-C,T,CVIET,I,R,N,L,G,E,G,A,C580Y,1,PfMDR1_dup_07,0,,True,K13 mutation present
+PD0532-C,T,CVIET,I,R,N,L,G,N,G,A,,0,,0,,False,Wild-type / no ns change
+PD0533-C,T,CVIET,I,R,N,L,G,E,G,A,G538V,1,PfMDR1_dup_03,0,,True,K13 mutation present
+PD0534-C,T,CVIET,I,R,N,L,G,E,G,A,C580Y,1,PfMDR1_dup_07,0,,True,K13 mutation present
+PD0535-C,T,CVIET,I,R,N,L,G,E,G,A,N458Y,1,PfMDR1_dup_07,0,,True,K13 mutation present
+PD0536-C,T,CVIET,I,R,N,L,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+PD0537-C,T,CVIET,I,R,N,L,G,E,G,A,C580Y,1,PfMDR1_dup_07,0,,True,K13 mutation present
+PD0538-C,T,CVIET,I,R,N,L,G,E,G,A,C580Y,1,PfMDR1_dup_07,0,,True,K13 mutation present
+PD0539-C,T,CVIET,I,R,N,L,G,E,G,A,G538V,0,,0,,True,K13 mutation present
+PD0540-C,T,CVIET,I,R,N,L,G,E,G,A,C580Y,1,PfMDR1_dup_04,0,,True,K13 mutation present
+PD0541-C,T,CVIET,I,R,N,L,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+PD0543-C,T,CVIET,I,R,N,I,G,E,G,A,,1,PfMDR1_dup_07,0,,False,Wild-type / no ns change
+PD0544-C,T,CVIET,I,R,N,I,G,E,G,A,,0,,0,,False,Wild-type / no ns change
+PD0545-C,T,CVIET,I,R,N,L,G,E,G,A,C580Y,1,PfMDR1_dup_04,0,,True,K13 mutation present
+PD0546-C,T,CVIET,I,R,N,L,G,E,G,A,G538V,1,PfMDR1_dup_03,0,,True,K13 mutation present
+PD0547-C,T,CVIET,I,R,N,L,G,E,G,A,N458Y,0,,0,,True,K13 mutation present
+PD0548-C,T,CVIET,I,R,N,L,G,E,G,A,A675V,1,PfMDR1_dup_07,0,,True,K13 mutation present
+PD0549-C,T,CVIET,I,R,N,L,G,E,G,A,G538V,1,PfMDR1_dup_03,0,,True,K13 mutation present
+PD0550-C,T,CVIET,I,R,N,L,G,E,G,A,,1,PfMDR1_dup_04,0,,False,Wild-type / no ns change
+PD0552-C,T,CVIET,I,R,N,L,G,E,G,A,P441L,1,PfMDR1_dup_07,0,,True,K13 mutation present
+PD0553-C,T,CVIET,I,R,N,L,G,E,G,A,C580Y,1,PfMDR1_dup_23,0,,True,K13 mutation present
+PD0554-C,T,CVIET,I,R,N,L,G,E,G,A,C580Y,1,PfMDR1_dup_03,0,,True,K13 mutation present
+PD0555-C,T,CVIET,I,R,N,L,G,N,G,A,F614L,0,,0,,True,K13 mutation present
+PD0556-C,T,CVIET,I,R,N,L,G,E,G,A,P441L,1,PfMDR1_dup_07,0,,True,K13 mutation present
+PD0557-C,T,CVIET,I,R,N,I,G,E,G,A,A675V,1,PfMDR1_dup_03,0,,True,K13 mutation present
+PD0558-C,T,CVIET,I,R,N,L,G,E,G,A,N458Y,1,PfMDR1_dup_03,0,,True,K13 mutation present
+PD0559-C,T,CVIET,I,R,N,L,G,E,G,A,N458Y,1,PfMDR1_dup_07,0,,True,K13 mutation present
+PD0561-C,T,CVIET,I,R,N,L,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+PD0562-C,T,CVIET,I,R,N,L,G,E,G,A,R561H,1,,0,,True,K13 mutation present
+PD0563-C,T,CVIET,I,R,N,L,G,E,G,A,P441L,1,PfMDR1_dup_07,0,,True,K13 mutation present
+PD0564-C,T,CVIET,I,R,N,L,G,E,G,A,P441L,1,PfMDR1_dup_07,0,,True,K13 mutation present
+PD0565-C,T,CVIET,I,R,N,L,G,E,G,A,R561H,1,PfMDR1_dup_07,0,,True,K13 mutation present
+PD0566-C,T,CVIET,"N,I",R,N,L,G,E,A,A,p441l,1,PfMDR1_dup_07,0,,True,K13 mutation present
+PD0567-C,T,CVIET,I,R,N,I,G,E,G,A,,1,PfMDR1_dup_03,0,,False,Wild-type / no ns change
+PD0569-C,T,CVIET,I,R,N,L,G,E,G,A,G538V,1,PfMDR1_dup_03,0,,True,K13 mutation present
+PD0570-C,T,CVIET,I,R,N,I,G,E,G,A,N458Y,1,PfMDR1_dup_03,0,,True,K13 mutation present
+PD0571-C,T,CVIET,I,R,N,I,G,E,G,A,C580Y,0,,0,,True,K13 mutation present
+PD0572-C,T,CVIET,I,R,N,L,G,E,G,A,C580Y,1,PfMDR1_dup_07,0,,True,K13 mutation present
+PD0573-C,T,CVIET,I,R,N,L,G,E,G,A,C580Y,1,PfMDR1_dup_04,0,,True,K13 mutation present
+PD0574-C,T,CVIET,I,R,N,L,G,E,G,A,,0,PfMDR1_dup_04,0,,False,Wild-type / no ns change
+PD0575-C,T,CVIET,I,R,N,I,G,E,A,A,R539T,1,PfMDR1_dup_06,0,,True,K13 mutation present
+PD0576-C,T,CVIET,I,R,N,I,G,E,A,A,r539t,1,PfMDR1_dup_06,0,,True,K13 mutation present
+PD0577-C,T,"CVIDT,CVIET",I,R,N,I,G,E,A,A,c580y,0,,0,PfPlasmepsin_1,True,K13 mutation present
+PD0578-C,T,CVIET,I,R,N,I,G,E,A,A,R539T,0,,0,,True,K13 mutation present
+PD0579-C,T,CVIET,I,R,N,I,G,E,A,A,R539T,0,,0,,True,K13 mutation present
+PD0580-C,T,CVIET,I,R,N,I,G,E,A,A,R539T,1,PfMDR1_dup_06,0,,True,K13 mutation present
+PD0581-C,T,CVIET,I,R,N,L,G,E,A,A,P441L,0,,0,,True,K13 mutation present
+PD0582-C,T,CVIET,I,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+PD0583-C,T,CVIET,I,R,N,I,G,E,G,A,G449A,0,,0,,True,K13 mutation present
+PD0584-C,T,CVIET,I,R,N,I,G,E,G,A,G449A,0,,0,,True,K13 mutation present
+PD0585-C,T,CVIET,I,R,N,L,G,E,G,A,,0,PfMDR1_dup_15,0,,False,Wild-type / no ns change
+PD0586-C,T,CVIET,I,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+PD0587-C,T,CVIET,I,R,N,I,G,E,G,A,G449A,0,,0,,True,K13 mutation present
+PD0589-C,T,CVIET,N,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+PD0590-C,T,CVIET,I,R,N,L,G,E,A,A,C580Y,0,,0,,True,K13 mutation present
+PD0591-C,T,CVIET,I,R,N,I,G,E,A,A,R539T,1,PfMDR1_dup_06,0,,True,K13 mutation present
+PD0592-C,T,CVIET,I,R,N,L,G,E,G,A,"p574l,p667a*",1,PfMDR1_dup_15,0,,True,K13 mutation present
+PD0626-C,T,CVIET,I,R,N,L,G,E,G,A,,0,,0,,False,Wild-type / no ns change
+PD0627-C,T,CVIET,I,R,N,L,G,E,G,A,A675V,1,,0,,True,K13 mutation present
+PD0629-C,T,CVIET,I,R,N,L,G,E,G,A,C580Y,0,,0,,True,K13 mutation present
+PD0630-C,T,CVIET,I,R,N,L,G,E,G,A,,0,,0,,False,Wild-type / no ns change
+PD0632-C,T,CVIET,I,R,N,L,G,E,G,A,,0,,0,,False,Wild-type / no ns change
+PD0635-C,T,CVIET,I,R,N,L,G,E,G,A,G538V,1,PfMDR1_dup_03,0,,True,K13 mutation present
+PD0636-C,T,CVIET,I,R,N,L,G,E,G,A,G538V,1,PfMDR1_dup_03,0,,True,K13 mutation present
+PD0637-C,T,CVIET,N,R,N,I,G,E,G,A,,0,,0,,False,Wild-type / no ns change
+PD0638-C,T,CVIET,I,R,N,L,G,N,G,A,,0,,0,,False,Wild-type / no ns change
+PD0648-C,T,CVIET,I,R,N,L,G,E,A,A,C580Y,0,,0,,True,K13 mutation present
+PD0651-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,0,,0,,True,K13 mutation present
+PD0658-C,T,CVIET,I,R,N,I,G,E,A,A,R539T,1,PfMDR1_dup_06,0,,True,K13 mutation present
+PD0659-C,T,CVIET,I,R,N,I,G,E,A,A,R539T,1,PfMDR1_dup_06,0,,True,K13 mutation present
+PD0662-C,T,CVIET,I,R,N,I,G,E,A,A,R539T,0,,0,,True,K13 mutation present
+PD0663-C,T,CVIET,I,R,N,I,G,E,A,A,R539T,1,PfMDR1_dup_06,0,,True,K13 mutation present
+PD0664-C,T,CVIET,I,R,N,I,G,E,A,A,R539T,0,,0,,True,K13 mutation present
+PD0667-C,T,CVIET,I,R,N,"L,I",G,"N,E","G,A",A,"c580y,r539t*",1,PfMDR1_dup_06,1,PfPlasmepsin_1,True,K13 mutation present
+PD0668-C,T,CVIET,I,R,N,I,G,E,A,A,R539T,1,PfMDR1_dup_06,0,,True,K13 mutation present
+PD0670-C,T,CVIET,I,R,N,I,G,E,A,A,R539T,0,,0,,True,K13 mutation present
+PH0502-C,T,CVIDT,I,R,N,I,G,K,A,T,,0,,0,,False,Wild-type / no ns change
+PH0503-C,T,CVIET,I,R,N,I,G,"N,K",G,A,C580Y,1,PfMDR1_dup_13,0,,True,K13 mutation present
+PH0504-C,T,CVIET,I,R,N,"I,L",G,"K,N","A,G",A,c580y,0,,1,PfPlasmepsin_1,True,K13 mutation present
+PH0505-C,T,"CVIDT,CVIET",N,R,N,I,A,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0506-C,T,CVIET,I,R,N,I,A,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0507-C,T,CVIET,I,R,N,I,A,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0508-C,T,CVIDT,I,R,N,I,A,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0510-C,T,"CVIDT,CVIET","N,I",R,N,I,G,"E,K",A,A,,0,,0,,False,Wild-type / no ns change
+PH0511-C,T,CVIET,I,R,N,"I,L",A,K,A,A,,1,PfMDR1_dup_13,0,,False,Wild-type / no ns change
+PH0513-C,T,CVIET,I,R,N,I,A,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0514-C,T,CVIET,I,R,N,I,G,K,A,A,C580Y,0,,0,,True,K13 mutation present
+PH0515-C,T,CVIET,I,R,N,I,G,N,G,A,Y493H,1,PfMDR1_dup_07,0,,True,K13 mutation present
+PH0516-C,T,CVIET,I,R,N,L,G,E,A,A,C580Y,1,PfMDR1_dup_13,0,,True,K13 mutation present
+PH0517-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0518-C,T,CVIET,I,R,N,I,G,N,G,A,,0,,0,,False,Wild-type / no ns change
+PH0519-C,T,CVIET,I,R,N,I,G,N,G,A,,0,,0,,False,Wild-type / no ns change
+PH0520-C,T,CVIET,I,R,N,I,G,N,G,A,Y493H,0,,0,,True,K13 mutation present
+PH0521-C,T,CVIET,I,R,N,I,G,N,G,A,,0,,0,,False,Wild-type / no ns change
+PH0522-C,T,CVIET,I,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+PH0523-C,T,CVIET,I,R,N,I,G,N,G,A,Y493H,1,PfMDR1_dup_07,0,,True,K13 mutation present
+PH0524-C,T,CVIDT,I,R,N,I,A,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0525-C,T,CVIET,I,R,N,L,G,E,A,A,C580Y,0,,0,,True,K13 mutation present
+PH0526-C,T,CVIET,I,R,N,L,G,N,G,A,,0,,1,PfPlasmepsin_1,False,Wild-type / no ns change
+PH0527-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,0,,1,PfPlasmepsin_1,True,K13 mutation present
+PH0528-C,T,CVIET,I,R,N,L,G,E,A,A,C580Y,0,,0,,True,K13 mutation present
+PH0529-C,T,CVIET,I,R,N,L,G,E,A,A,C580Y,1,,1,PfPlasmepsin_1,True,K13 mutation present
+PH0530-C,T,CVIET,I,R,N,I,G,E,A,A,R539T,1,PfMDR1_dup_06,0,,True,K13 mutation present
+PH0531-C,T,CVIET,I,R,N,I,G,E,A,A,Y493H,0,,0,,True,K13 mutation present
+PH0532-C,T,CVIET,I,R,N,I,G,E,A,A,R539T,1,PfMDR1_dup_06,0,,True,K13 mutation present
+PH0533-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,1,,1,PfPlasmepsin_1,True,K13 mutation present
+PH0534-C,T,CVIET,I,R,N,L,G,E,A,A,C580Y,1,,0,,True,K13 mutation present
+PH0535-C,T,CVIET,I,R,N,I,G,E,A,A,R539T,1,PfMDR1_dup_06,0,,True,K13 mutation present
+PH0536-C,T,CVIET,I,R,N,L,G,"N,E",G,A,C580Y,0,,1,PfPlasmepsin_1,True,K13 mutation present
+PH0537-C,T,CVIET,I,R,N,I,G,E,A,A,R539T,1,PfMDR1_dup_06,0,,True,K13 mutation present
+PH0538-C,T,CVIET,I,R,N,L,G,E,G,A,C580Y,1,PfMDR1_dup_13,0,,True,K13 mutation present
+PH0539-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,0,,1,PfPlasmepsin_1,True,K13 mutation present
+PH0540-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,1,PfMDR1_dup_20,1,PfPlasmepsin_1,True,K13 mutation present
+PH0541-C,T,CVIET,I,R,N,L,G,E,A,A,C580Y,0,,1,PfPlasmepsin_1,True,K13 mutation present
+PH0542-C,T,CVIET,I,R,N,L,G,N,G,A,,0,,1,PfPlasmepsin_1,False,Wild-type / no ns change
+PH0543-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,1,PfMDR1_dup_13,1,PfPlasmepsin_1,True,K13 mutation present
+PH0544-C,T,CVIET,I,R,N,L,G,E,A,A,C580Y,1,,1,PfPlasmepsin_1,True,K13 mutation present
+PH0545-C,T,CVIET,I,R,N,L,G,N,G,A,,0,,1,PfPlasmepsin_1,False,Wild-type / no ns change
+PH0546-C,T,CVIET,I,R,N,L,G,N,G,A,,0,,1,PfPlasmepsin_1,False,Wild-type / no ns change
+PH0547-C,T,CVIET,I,R,N,L,G,"N,E*","G,A",A,C580Y,0,,1,PfPlasmepsin_1,True,K13 mutation present
+PH0548-C,T,CVIET,I,R,N,L,G,"E,N*",G,A,H719N,0,,0,,True,K13 mutation present
+PH0549-C,T,CVIET,I,R,N,I,G,E,A,A,Y493H,0,,0,,True,K13 mutation present
+PH0551-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,1,PfMDR1_dup_18,1,PfPlasmepsin_1,True,K13 mutation present
+PH0552-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,0,PfMDR1_dup_13,1,PfPlasmepsin_1,True,K13 mutation present
+PH0553-C,T,CVIET,I,R,N,L,G,E,A,A,C580Y,1,PfMDR1_dup_13,0,,True,K13 mutation present
+PH0554-C,T,CVIET,I,R,N,L,G,E,A,A,C580Y,1,PfMDR1_dup_13,0,PfPlasmepsin_1,True,K13 mutation present
+PH0555-C,T,CVIET,I,R,N,L,G,N,G,A,,0,,1,PfPlasmepsin_1,False,Wild-type / no ns change
+PH0556-C,T,CVIET,I,R,N,L,G,E,A,A,C580Y,0,,1,PfPlasmepsin_1,True,K13 mutation present
+PH0557-C,T,CVIET,I,R,N,L,G,N,G,A,,0,PfMDR1_dup_13,1,PfPlasmepsin_1,False,Wild-type / no ns change
+PH0558-C,T,CVIET,I,R,N,L,G,E,G,A,C580Y,0,,1,PfPlasmepsin_1,True,K13 mutation present
+PH0559-C,T,CVIET,I,R,N,L,G,E,A,A,C580Y,1,PfMDR1_dup_13,0,,True,K13 mutation present
+PH0560-C,T,CVIET,I,R,N,L,G,E,A,A,C580Y,0,,1,PfPlasmepsin_1,True,K13 mutation present
+PH0561-C,T,CVIET,I,R,N,L,G,E,G,A,C580Y,0,,1,PfPlasmepsin_1,True,K13 mutation present
+PH0562-C,T,CVIET,I,R,N,L,G,E,A,A,C580Y,0,PfMDR1_dup_11,1,PfPlasmepsin_1,True,K13 mutation present
+PH0563-C,T,CVIET,I,R,N,L,G,K,G,A,C580Y,0,,1,PfPlasmepsin_1,True,K13 mutation present
+PH0564-C,T,CVIET,I,R,N,L,G,N,G,A,,1,PfMDR1_dup_13,-1,PfPlasmepsin_1,False,Wild-type / no ns change
+PH0565-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,0,,1,PfPlasmepsin_1,True,K13 mutation present
+PH0566-C,T,CVIET,I,R,N,L,G,"E,K",A,A,C580Y,0,,1,PfPlasmepsin_1,True,K13 mutation present
+PH0568-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,0,,0,,True,K13 mutation present
+PH0569-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0570-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,0,,1,PfPlasmepsin_1,True,K13 mutation present
+PH0571-C,T,CVIET,I,R,N,L,G,E,A,A,,0,,1,PfPlasmepsin_1,False,Wild-type / no ns change
+PH0572-C,T,CVIET,I,R,N,L,G,"N,E*","G,A",A,C580Y,0,,1,PfPlasmepsin_1,True,K13 mutation present
+PH0573-C,T,CVIET,I,R,N,I,G,N,G,A,"y493h,c580y*",0,,1,PfPlasmepsin_1,True,K13 mutation present
+PH0574-C,T,CVIET,I,R,N,I,G,K,A,A,,1,PfMDR1_dup_21,0,,False,Wild-type / no ns change
+PH0576-C,T,CVIET,I,R,N,I,G,N,G,A,C580Y,1,PfMDR1_dup_07,0,,True,K13 mutation present
+PH0578-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,0,,1,PfPlasmepsin_1,True,K13 mutation present
+PH0579-C,-,-,I,R,N,I,G,E,A,A,R539T,1,PfMDR1_dup_06,0,,True,K13 mutation present
+PH0580-C,T,CVIET,I,R,N,I,G,E,A,A,d584v,0,,0,,True,K13 mutation present
+PH0582-C,T,CVIET,I,R,N,L,G,E,A,A,,1,PfMDR1_dup_13,0,,False,Wild-type / no ns change
+PH0583-C,T,CVIET,I,R,N,I,G,N,G,A,Y493H,0,,1,PfPlasmepsin_1,True,K13 mutation present
+PH0584-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,0,,1,PfPlasmepsin_1,True,K13 mutation present
+PH0585-C,T,CVIDT,I,R,N,I,G,N,G,A,,0,,0,,False,Wild-type / no ns change
+PH0586-C,T,CVIET,I,R,N,L,G,E,A,A,C580Y,0,,0,,True,K13 mutation present
+PH0587-C,T,CVIET,I,R,N,L,G,E,A,A,C580Y,0,,0,,True,K13 mutation present
+PH0588-C,T,CVIDT,I,R,N,I,A,K,A,A,,1,PfMDR1_dup_13,0,,False,Wild-type / no ns change
+PH0589-C,T,CVIET,I,R,N,I,A,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0590-C,T,CVIDT,"I,N",R,N,I,"A,G","K,E",A,A,,0,,0,PfPlasmepsin_1,False,Wild-type / no ns change
+PH0592-C,T,CVIET,I,R,N,I,G,N,G,A,,0,,0,,False,Wild-type / no ns change
+PH0593-C,T,CVIET,I,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+PH0594-C,T,CVIET,I,R,N,I,"A,G","K,E",A,A,,0,,0,,False,Wild-type / no ns change
+PH0595-C,T,CVIET,I,R,N,"L,I","G,A",K,A,A,c580y,0,,0,,True,K13 mutation present
+PH0596-C,T,CVIET,I,R,N,I,G,E,G,A,C580Y,0,,0,,True,K13 mutation present
+PH0597-C,T,CVIDT,I,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+PH0598-C,T,CVIET,I,R,N,I,A,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0599-C,T,CVIDT,I,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+PH0600-C,T,CVIDT,I,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+PH0601-C,T,CVIET,I,R,N,I,G,N,G,A,,0,,0,,False,Wild-type / no ns change
+PH0602-C,T,CVIET,I,R,N,I,G,K,A,A,C580Y,0,,0,,True,K13 mutation present
+PH0603-C,T,CVIET,I,R,N,L,"A,G",K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0604-C,T,CVIDT,I,R,N,I,G,N,G,A,,0,,0,,False,Wild-type / no ns change
+PH0605-C,T,CVIET,I,R,N,I,G,N,G,A,,0,,0,,False,Wild-type / no ns change
+PH0608-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0609-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0610-C,T,CVIDT,I,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+PH0611-C,T,CVIET,I,R,N,L,G,E,A,A,C580Y,0,,0,,True,K13 mutation present
+PH0613-C,T,CVIDT,I,R,N,I,G,N,G,A,,0,,0,,False,Wild-type / no ns change
+PH0614-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0617-C,T,CVIDT,N,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0619-C,T,CVIDT,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0621-C,T,CVIDT,N,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0623-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0624-C,T,CVIET,I,R,N,I,A,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0625-C,K,CVMNK,N,R,N,I,A,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0626-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0627-C,T,CVIET,N,R,N,I,G,K,"A,G",A,,0,,0,,False,Wild-type / no ns change
+PH0628-C,T,CVIET,N,R,N,I,G,K,"A,G",A,,0,,0,,False,Wild-type / no ns change
+PH0629-C,T,"CVIDT,CVIET",I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0630-C,T,CVIDT,N,R,N,I,A,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0631-C,K,CVMNK,N,R,N,I,A,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0632-C,T,CVIDT,I,R,N,I,A,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0633-C,T,CVIET,I,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+PH0634-C,T,CVIET,I,R,N,I,A,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0635-C,T,"CVIET,CVIDT","I,N",R,N,I,G,"E,K",A,A,,0,,0,,False,Wild-type / no ns change
+PH0636-C,T,CVIDT,I,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+PH0637-C,T,CVIET,I,R,N,I,"G,A","E,K",A,A,,0,,0,,False,Wild-type / no ns change
+PH0638-C,T,CVIET,I,R,N,I,G,K,A,A,S459L,0,,0,,True,K13 mutation present
+PH0639-C,T,CVIET,I,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+PH0640-C,T,CVIET,N,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+PH0641-C,T,CVIET,N,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0642-C,"T,K","CVIDT,CVMNK","I,N",R,N,I,"A,G",K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0643-C,T,CVIDT,I,R,N,I,A,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0644-C,T,CVIET,I,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+PH0645-C,T,"CVIDT,CVIET","I,N",R,N,I,"G,A","E,K",A,A,,0,,0,,False,Wild-type / no ns change
+PH0646-C,T,"CVIET,CVIDT",N,R,N,I,"A,G",K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0647-C,T,CVIET,I,R,N,I,A,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0648-C,T,CVIDT,I,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+PH0650-C,K,CVMNK,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0651-C,T,CVIET,N,R,N,I,G,K,"A,G",A,,0,,0,,False,Wild-type / no ns change
+PH0676-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,0,PfMDR1_dup_13,1,PfPlasmepsin_1,True,K13 mutation present
+PH0677-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,0,,0,,True,K13 mutation present
+PH0678-C,T,CVIET,I,R,N,L,G,N,G,A,,0,,0,,False,Wild-type / no ns change
+PH0679-C,T,CVIET,I,R,N,I,G,E,A,A,,0,PfMDR1_dup_13,0,,False,Wild-type / no ns change
+PH0680-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,1,PfMDR1_dup_13,0,PfPlasmepsin_1,True,K13 mutation present
+PH0681-C,T,CVIET,I,R,N,L,G,E,"A,G",A,C580Y,1,,0,PfPlasmepsin_1,True,K13 mutation present
+PH0682-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,0,,1,PfPlasmepsin_1,True,K13 mutation present
+PH0683-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,1,,1,PfPlasmepsin_1,True,K13 mutation present
+PH0684-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,0,,1,PfPlasmepsin_1,True,K13 mutation present
+PH0685-C,T,CVIET,I,R,N,I,G,N,G,A,C580Y,1,PfMDR1_dup_06,0,,True,K13 mutation present
+PH0686-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,0,,1,PfPlasmepsin_1,True,K13 mutation present
+PH0687-C,T,CVIET,I,R,N,I,G,E,A,A,R539T,1,PfMDR1_dup_06,0,,True,K13 mutation present
+PH0692-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,0,,1,PfPlasmepsin_1,True,K13 mutation present
+PH0694-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,0,,1,PfPlasmepsin_1,True,K13 mutation present
+PH0695-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,0,,0,PfPlasmepsin_1,True,K13 mutation present
+PH0696-C,T,CVIET,I,R,N,I,G,E,A,A,R539T,1,PfMDR1_dup_06,0,,True,K13 mutation present
+PH0697-C,T,CVIET,I,R,N,I,G,E,A,A,C580Y,1,,1,PfPlasmepsin_1,True,K13 mutation present
+PH0698-C,T,CVIET,I,R,N,"I,L",G,N,G,A,,0,,0,,False,Wild-type / no ns change
+PH0700-C,T,CVIET,I,R,N,I,G,E,A,A,R539T,1,PfMDR1_dup_06,0,,True,K13 mutation present
+PH0701-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,0,,0,,True,K13 mutation present
+PH0702-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,1,PfMDR1_dup_13,1,PfPlasmepsin_1,True,K13 mutation present
+PH0703-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,1,PfMDR1_dup_13,0,,True,K13 mutation present
+PH0704-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,1,PfPlasmepsin_1,False,Wild-type / no ns change
+PH0706-C,T,CVIET,I,R,N,L,G,E,G,A,C580Y,0,,1,PfPlasmepsin_1,True,K13 mutation present
+PH0707-C,T,CVIET,I,R,N,L,G,E,A,A,C580Y,1,PfMDR1_dup_13,0,,True,K13 mutation present
+PH0708-C,T,CVIET,I,R,N,L,G,E,A,A,C580Y,0,,1,PfPlasmepsin_1,True,K13 mutation present
+PH0709-C,T,CVIET,I,R,N,L,G,E,A,A,,0,,1,PfPlasmepsin_1,False,Wild-type / no ns change
+PH0712-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,1,PfMDR1_dup_13,1,PfPlasmepsin_1,True,K13 mutation present
+PH0713-C,T,"CVIDT,CVIET",I,R,N,"L,I",G,N,G,A,c580y,0,,-1,PfPlasmepsin_1,True,K13 mutation present
+PH0714-C,T,-,I,R,N,I,G,N,"G,A",A,"c580y,r539t/h719n*",1,,0,PfPlasmepsin_1,True,K13 mutation present
+PH0715-C,T,CVIET,I,R,N,L,G,E,A,A,C580Y,0,,1,PfPlasmepsin_1,True,K13 mutation present
+PH0716-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,0,,1,PfPlasmepsin_1,True,K13 mutation present
+PH0717-C,T,CVIET,I,R,N,I,G,K,A,A,,1,PfMDR1_dup_21,0,,False,Wild-type / no ns change
+PH0718-C,T,CVIET,I,R,N,I,G,"E,K",A,A,C580Y,0,,0,,True,K13 mutation present
+PH0719-C,T,CVIET,I,R,N,L,G,E,A,A,C580Y,1,PfMDR1_dup_13,0,,True,K13 mutation present
+PH0722-C,T,CVIET,I,R,N,L,G,E,A,A,C580Y,1,PfMDR1_dup_13,0,PfPlasmepsin_1,True,K13 mutation present
+PH0723-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,0,,1,PfPlasmepsin_1,True,K13 mutation present
+PH0724-C,T,CVIET,I,R,N,"L,I",G,"E,N*","G,A",A,c580y,1,PfMDR1_dup_06,1,PfPlasmepsin_1,True,K13 mutation present
+PH0725-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0726-Cx,T,CVIET,I,R,N,"L,I",G,"K,E",A,A,c580y,0,,1,PfPlasmepsin_1,True,K13 mutation present
+PH0727-C,T,CVIDT,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0728-C,T,CVIET,I,R,N,L,G,E,A,A,C580Y,1,PfMDR1_dup_13,0,,True,K13 mutation present
+PH0729-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,-1,PfPlasmepsin_1,False,Wild-type / no ns change
+PH0730-C,T,CVIDT,I,R,N,I,G,N,G,A,,0,,0,,False,Wild-type / no ns change
+PH0731-C,T,CVIET,I,R,N,I,G,E,A,A,R539T,1,PfMDR1_dup_06,0,,True,K13 mutation present
+PH0732-C,T,CVIDT,I,R,N,I,G,N,G,A,,0,,0,,False,Wild-type / no ns change
+PH0733-C,T,CVIET,I,R,N,I,G,"K,E","A,G",A,c580y,0,,0,,True,K13 mutation present
+PH0734-C,T,"CVIDT,CVIET",I,R,N,I,G,"K,E",A,A,,0,,0,,False,Wild-type / no ns change
+PH0735-C,T,CVIET,I,R,N,I,G,"K,E","A,G",A,c580y,0,,0,,True,K13 mutation present
+PH0736-C,T,"CVIET,CVIDT",I,R,N,I,G,"K,E",A,A,,0,,0,,False,Wild-type / no ns change
+PH0737-C,T,CVIDT,I,R,N,I,A,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0738-C,T,CVIET,I,R,N,I,G,N,G,A,Y493H,1,PfMDR1_dup_07,0,,True,K13 mutation present
+PH0739-C,T,CVIDT,I,R,N,I,G,N,G,A,,0,,0,,False,Wild-type / no ns change
+PH0741-C,T,"CVIDT,CVIET",I,R,N,"I,L",G,N,G,A,c580y,0,,-1,PfPlasmepsin_1,True,K13 mutation present
+PH0742-C,T,CVIET,I,R,N,I,G,N,G,A,,0,,0,,False,Wild-type / no ns change
+PH0743-C,T,CVIET,I,R,N,I,G,N,G,A,,0,,0,,False,Wild-type / no ns change
+PH0744-C,T,CVIET,I,R,N,I,"G,A",K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0745-C,T,CVIET,I,R,N,I,G,E,A,A,R539T,1,PfMDR1_dup_06,0,,True,K13 mutation present
+PH0746-C,T,CVIDT,I,R,N,I,A,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0747-Cx,T,CVIDT,I,R,N,I,G,"N,E*","G,A",A,,0,,0,,False,Wild-type / no ns change
+PH0749-C,T,CVIDT,I,R,N,I,A,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0750-Cx,T,CVIDT,I,R,N,I,A,K,A,A,,-1,,-1,,False,Wild-type / no ns change
+PH0752-C,T,CVIDT,I,R,N,I,G,N,G,A,,0,,0,,False,Wild-type / no ns change
+PH0753-Cx,T,CVIET,I,R,N,I,G,K,A,A,C580Y,0,PfMDR1_dup_02,0,PfPlasmepsin_1,True,K13 mutation present
+PH0754-C,T,CVIDT,I,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+PH0755-C,T,CVIET,I,R,N,L,G,E,A,A,C580Y,0,,0,,True,K13 mutation present
+PH0756-Cx,T,CVIDT,I,R,N,I,A,K,A,A,,-1,,-1,,False,Wild-type / no ns change
+PH0757-C,T,CVIET,I,R,N,L,G,E,A,A,C580Y,1,PfMDR1_dup_13,0,,True,K13 mutation present
+PH0758-C,T,CVIDT,I,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+PH0759-C,T,CVIDT,I,R,N,I,G,N,G,A,,0,,0,,False,Wild-type / no ns change
+PH0760-C,T,CVIDT,I,R,N,I,A,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0761-C,T,CVIDT,I,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+PH0762-Cx,T,CVIET,I,R,N,L,G,E,A,A,,0,,0,PfPlasmepsin_1,False,Wild-type / no ns change
+PH0763-C,T,CVIET,I,R,N,I,"G,A","K,E",A,A,,0,,0,,False,Wild-type / no ns change
+PH0764-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0765-C,T,CVIET,I,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+PH0766-Cx,T,CVIET,N,R,N,I,G,K,"A,G",A,,0,,0,,False,Wild-type / no ns change
+PH0767-C,T,CVIET,N,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0768-C,T,CVIET,N,R,N,I,G,K,"A,G",A,,0,,0,,False,Wild-type / no ns change
+PH0769-C,T,CVIET,N,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0770-C,T,CVIDT,I,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+PH0772-C,K,CVMNK,N,R,N,I,A,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0773-Cx,T,CVIET,I,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+PH0774-C,T,CVIET,N,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0775-Cx,T,CVIET,I,R,N,I,A,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0776-C,K,CVMNK,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0777-C,T,CVIET,"I,N",R,N,I,"A,G",K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0778-C,T,CVIDT,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0779-Cx,T,CVIDT,N,R,N,I,G,K,G,A,,0,,0,,False,Wild-type / no ns change
+PH0780-C,T,CVIDT,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0782-C,T,CVIET,I,R,N,I,G,"K,E",A,A,,0,,0,,False,Wild-type / no ns change
+PH0783-C,K,CVMNK,N,R,N,I,A,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0784-C,T,CVIDT,I,R,N,L,G,E,A,A,C580Y,0,,0,,True,K13 mutation present
+PH0785-Cx,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0786-Cx,T,CVIDT,I,R,N,I,G,E,A,A,C580Y,0,,0,,True,K13 mutation present
+PH0788-C,T,CVIDT,N,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+PH0789-C,T,CVIDT,N,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0790-C,T,CVIET,N,R,N,I,A,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0793-C,T,CVIDT,N,R,N,I,G,K,A,T,,0,,0,,False,Wild-type / no ns change
+PH0794-C,T,CVIDT,N,R,N,I,G,K,A,A,,0,PfMDR1_dup_15,0,,False,Wild-type / no ns change
+PH0795-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0797-C,T,CVIDT,N,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0800-C,T,"CVIET,CVIDT",I,R,N,I,G,"K,E",A,A,,0,,0,,False,Wild-type / no ns change
+PH0801-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0802-C,T,CVIDT,N,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0805-C,T,CVIDT,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0807-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0810-C,T,CVIET,I,R,N,I,A,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0811-C,T,CVIET,I,R,N,I,A,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0813-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0814-Cx,T,CVIET,I,R,N,L,G,Y,A,A,,-1,,-1,,False,Wild-type / no ns change
+PH0815-C,T,"CVIDT,CVIET",I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0817-C,T,CVIET,I,R,N,I,G,N,G,A,R539T,1,,0,,True,K13 mutation present
+PH0818-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,0,,0,,True,K13 mutation present
+PH0819-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,0,,0,,True,K13 mutation present
+PH0820-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,0,,0,,True,K13 mutation present
+PH0821-C,T,CVIET,I,R,N,"L,I",G,N,G,A,"c580y,r539t/c580y",0,,0,,True,K13 mutation present
+PH0822-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,0,,1,PfPlasmepsin_1,True,K13 mutation present
+PH0823-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,0,,0,,True,K13 mutation present
+PH0824-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,0,,1,PfPlasmepsin_1,True,K13 mutation present
+PH0825-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,0,,1,PfPlasmepsin_1,True,K13 mutation present
+PH0826-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,0,,0,,True,K13 mutation present
+PH0828-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,0,,0,,True,K13 mutation present
+PH0829-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,0,,1,PfPlasmepsin_1,True,K13 mutation present
+PH0830-C,T,CVIET,I,R,N,L,G,E,A,A,C580Y,0,,1,PfPlasmepsin_1,True,K13 mutation present
+PH0831-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,0,,1,PfPlasmepsin_1,True,K13 mutation present
+PH0832-C,T,CVIET,I,R,N,I,G,K,A,A,R539T,1,PfMDR1_dup_13,0,,True,K13 mutation present
+PH0833-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,0,,0,,True,K13 mutation present
+PH0834-C,T,CVIET,I,R,N,I,G,K,G,A,C580Y,1,PfMDR1_dup_13,0,PfPlasmepsin_1,True,K13 mutation present
+PH0835-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,0,,1,PfPlasmepsin_1,True,K13 mutation present
+PH0836-C,T,CVIET,I,R,N,I,G,E,A,A,R539T,1,PfMDR1_dup_06,0,,True,K13 mutation present
+PH0837-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,0,,0,,True,K13 mutation present
+PH0838-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,0,,0,PfPlasmepsin_1,True,K13 mutation present
+PH0839-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,0,,0,,True,K13 mutation present
+PH0840-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,0,,0,,True,K13 mutation present
+PH0841-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,0,,1,PfPlasmepsin_1,True,K13 mutation present
+PH0842-C,T,CVIET,I,R,N,I,G,N,G,A,C580Y,1,PfMDR1_dup_06,0,,True,K13 mutation present
+PH0843-C,T,CVIET,I,R,N,L,G,E,A,A,C580Y,0,,0,,True,K13 mutation present
+PH0844-C,T,CVIET,I,R,N,I,G,N,G,A,C580Y,1,PfMDR1_dup_13,0,,True,K13 mutation present
+PH0845-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,0,,1,PfPlasmepsin_1,True,K13 mutation present
+PH0846-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,0,,1,PfPlasmepsin_1,True,K13 mutation present
+PH0847-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,0,,0,,True,K13 mutation present
+PH0848-C,T,CVIET,I,R,N,I,A,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0849-C,T,"CVIET,CVIDT",N,R,N,"L,I",G,"E,K","G,A",A,,0,,0,,False,Wild-type / no ns change
+PH0850-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,0,,0,,True,K13 mutation present
+PH0851-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,0,,1,PfPlasmepsin_1,True,K13 mutation present
+PH0852-C,T,CVIET,I,R,N,L,G,E,A,S,I543T,0,,0,,True,K13 mutation present
+PH0853-C,T,CVIET,I,R,N,L,G,E,A,S,I543T,0,,0,,True,K13 mutation present
+PH0854-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,0,,0,,True,K13 mutation present
+PH0855-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,0,,0,,True,K13 mutation present
+PH0856-C,T,CVIET,I,R,N,I,G,"E,K",A,A,C580Y,0,,0,,True,K13 mutation present
+PH0858-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,0,,0,,True,K13 mutation present
+PH0860-Cx,T,CVIET,I,R,N,I,G,K,A,A,C580Y,0,,-1,PfPlasmepsin_1,True,K13 mutation present
+PH0863-Cx,T,CVIET,I,R,N,"L,I",G,E,A,A,,0,,1,PfPlasmepsin_1,False,Wild-type / no ns change
+PH0865-C,T,CVIET,I,R,N,L,A,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0866-C,T,CVIET,I,R,N,L,A,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0868-Cx,T,CVIET,I,R,N,L,G,N,G,A,C580Y,-1,,1,PfPlasmepsin_1,True,K13 mutation present
+PH0870-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,0,,0,,True,K13 mutation present
+PH0871-C,T,CVIET,I,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+PH0872-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0873-Cx,T,CVIET,-,-,N,I,G,N,G,A,,-1,,-1,,False,Wild-type / no ns change
+PH0874-Cx,T,CVIET,I,R,N,L,G,N,G,A,C580Y,0,,1,PfPlasmepsin_1,True,K13 mutation present
+PH0875-C,T,CVIDT,I,R,N,L,G,N,G,A,,0,,0,,False,Wild-type / no ns change
+PH0876-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0877-C,T,CVIDT,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0878-C,T,CVIDT,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0879-C,T,CVIET,I,R,N,I,A,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0880-C,T,CVIET,I,R,N,I,A,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0882-C,"K,T","CVMNK,CVIET",I,R,N,I,"A,G","K,E",A,A,,0,,0,,False,Wild-type / no ns change
+PH0885-Cx,T,CVIET,I,R,N,I,A,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0886-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,0,,0,,True,K13 mutation present
+PH0887-C,T,CVIET,I,R,N,I,G,N,G,A,C580Y,0,,0,,True,K13 mutation present
+PH0888-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,0,,1,PfPlasmepsin_1,True,K13 mutation present
+PH0889-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,0,,0,PfPlasmepsin_1,True,K13 mutation present
+PH0890-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,0,,1,PfPlasmepsin_1,True,K13 mutation present
+PH0891-Cx,T,CVIET,I,R,N,L,G,N,G,A,C580Y,-1,PfMDR1_dup_02,1,PfPlasmepsin_1,True,K13 mutation present
+PH0892-C,T,CVIET,I,R,N,I,G,"K,N","A,G",A,"r539t,c580y*",1,PfMDR1_dup_13,0,,True,K13 mutation present
+PH0894-C,T,CVIET,I,R,N,L,G,E,A,A,C580Y,1,PfMDR1_dup_15,0,,True,K13 mutation present
+PH0895-C,T,CVIET,I,R,N,I,G,N,G,A,,0,,0,,False,Wild-type / no ns change
+PH0896-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,0,,0,,True,K13 mutation present
+PH0898-C,T,CVIET,I,R,N,I,G,N,G,A,,0,,0,,False,Wild-type / no ns change
+PH0899-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,0,,1,PfPlasmepsin_1,True,K13 mutation present
+PH0900-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,0,,1,PfPlasmepsin_1,True,K13 mutation present
+PH0901-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,0,,1,PfPlasmepsin_1,True,K13 mutation present
+PH0902-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,0,,1,PfPlasmepsin_1,True,K13 mutation present
+PH0903-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,0,,1,PfPlasmepsin_1,True,K13 mutation present
+PH0904-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,0,,1,PfPlasmepsin_1,True,K13 mutation present
+PH0905-C,T,CVIET,I,R,N,L,G,"E,K",A,A,,0,,1,PfPlasmepsin_1,False,Wild-type / no ns change
+PH0906-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,0,,1,PfPlasmepsin_3,True,K13 mutation present
+PH0907-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,0,,1,PfPlasmepsin_1,True,K13 mutation present
+PH0908-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,0,,1,PfPlasmepsin_1,True,K13 mutation present
+PH0909-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,0,,1,PfPlasmepsin_1,True,K13 mutation present
+PH0910-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,0,,1,PfPlasmepsin_1,True,K13 mutation present
+PH0911-Cx,T,CVIET,I,R,N,L,G,N,G,A,C580Y,-1,,-1,PfPlasmepsin_1,True,K13 mutation present
+PH0912-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,0,,1,PfPlasmepsin_3,True,K13 mutation present
+PH0915-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,0,,1,PfPlasmepsin_1,True,K13 mutation present
+PH0916-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,0,,1,PfPlasmepsin_1,True,K13 mutation present
+PH0917-Cx,T,CVIET,I,R,N,I,G,E,A,A,,-1,PfMDR1_dup_02,0,,False,Wild-type / no ns change
+PH0918-Cx,T,CVIET,I,R,N,L,G,"E,N",G,A,,-1,,-1,PfPlasmepsin_1,False,Wild-type / no ns change
+PH0919-C,T,CVIET,I,R,N,"I,L",G,E,A,A,c580y,0,,0,,True,K13 mutation present
+PH0920-Cx,T,CVIET,I,R,N,L,G,E,A,A,C580Y,-1,,0,,True,K13 mutation present
+PH0921-C,T,CVIET,I,R,N,I,G,N,G,A,,0,,0,,False,Wild-type / no ns change
+PH0923-Cx,T,CVIET,I,R,N,I,G,K,A,A,,-1,,-1,,False,Wild-type / no ns change
+PH0924-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0925-C,T,CVIDT,I,R,N,I,G,N,G,A,,0,,0,,False,Wild-type / no ns change
+PH0926-C,T,CVIET,I,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+PH0927-C,T,CVIET,I,R,N,L,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0928-C,T,CVIDT,N,R,N,I,A,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0929-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0930-Cx,T,CVIET,I,R,N,L,G,K,A,A,,-1,,-1,,False,Wild-type / no ns change
+PH0931-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0932-C,T,CVIET,I,R,N,L,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0933-C,T,CVIDT,I,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+PH0935-C,T,CVIET,N,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0936-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0937-C,T,CVIET,I,R,N,I,A,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0938-C,T,"CVIET,CVIDT","N,I",R,N,I,"G,A",K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0939-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0940-Cx,T,CVIET,I,R,N,I,A,K,A,A,,-1,,-1,,False,Wild-type / no ns change
+PH0941-C,T,"CVIDT,CVIET",I,R,N,I,"G,A",K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0942-Cx,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0976-C,T,CVIDT,I,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+PH0979-C,T,CVIDT,I,R,N,I,G,N,G,A,,0,,0,,False,Wild-type / no ns change
+PH0980-C,T,CVIDT,I,R,N,I,A,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0981-C,T,CVIET,I,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+PH0982-C,T,CVIET,I,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+PH0983-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+PH0984-C,T,CVIDT,I,R,N,L,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+PH0985-C,T,CVIET,I,R,N,I,G,N,G,A,,0,,0,,False,Wild-type / no ns change
+PH0986-C,T,CVIET,I,R,N,L,G,E,A,A,C580Y,0,,0,,True,K13 mutation present
+PH0987-C,T,CVIET,I,R,N,L,G,E,A,A,C580Y,0,,0,,True,K13 mutation present
+PH0991-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,0,,1,PfPlasmepsin_1,True,K13 mutation present
+PH0994-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,0,,1,PfPlasmepsin_1,True,K13 mutation present
+PH0996-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,0,,1,PfPlasmepsin_1,True,K13 mutation present
+PH0997-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,0,,1,PfPlasmepsin_1,True,K13 mutation present
+PH0999-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,0,,1,PfPlasmepsin_1,True,K13 mutation present
+PH1000-C,T,CVIDT,I,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+PH1001-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,0,,1,PfPlasmepsin_1,True,K13 mutation present
+PH1002-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,0,,1,PfPlasmepsin_1,True,K13 mutation present
+PH1003-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,0,,1,PfPlasmepsin_1,True,K13 mutation present
+PH1007-C,T,CVIDT,I,R,N,"I,L","A,G","K,N",A,A,,0,,0,,False,Wild-type / no ns change
+PH1136-C,T,CVIET,I,R,N,L,G,N,G,A,C580Y,0,,0,,True,K13 mutation present
+PH1137-C,T,CVIET,I,R,N,I,G,N,G,A,,0,,1,PfPlasmepsin_1,False,Wild-type / no ns change
+PR0114-C,T,CVIET,N,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+PR0115-C,T,CVIET,I,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+PR0116-C,T,CVIET,"I,N",R,N,"I,L",G,E,A,A,,0,,0,,False,Wild-type / no ns change
+PR0117-C,T,CVIET,I,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+PR0118-C,T,CVIET,I,R,N,L,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+PR0119-C,K,CVMNK,"I,N",R,N,"L,I","G,A","E,K",A,A,,0,,0,,False,Wild-type / no ns change
+PR0120-C,T,CVIET,I,R,N,L,G,E,G,A,,0,,0,,False,Wild-type / no ns change
+PR0121-C,T,CVIET,N,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+PR0122-C,T,CVIET,N,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+PR0123-C,T,CVIET,I,R,N,L,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+PR0124-C,T,CVIET,N,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+PR0125-C,T,CVIET,N,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+PR0126-C,K,CVMNK,N,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+PR0127-C,"K,T","CVMNK,CVIET",I,R,N,L,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+PR0128-C,T,CVIET,N,R,N,L,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+PR0129-C,T,CVIET,N,R,N,I,"A,G",K,A,A,,0,,0,,False,Wild-type / no ns change
+PR0130-C,T,CVIET,I,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+PR0131-C,T,CVIET,I,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+PR0132-C,T,CVIET,N,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+PR0133-C,T,CVIET,N,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+PR0134-C,T,CVIET,"N,I",R,N,"I,L","G,A",K,"G,A",A,,0,,0,,False,Wild-type / no ns change
+PR0135-C,T,CVIET,"I,N",R,N,"L,I",G,E,"G,A",A,,0,,0,,False,Wild-type / no ns change
+PR0136-C,T,CVIET,N,R,N,L,G,E,A,A,,0,PfMDR1_dup_19,0,,False,Wild-type / no ns change
+PR0137-C,T,CVIET,"I,N",R,N,"I,L",G,E,A,A,,0,,0,,False,Wild-type / no ns change
+PR0138-C,T,CVIET,N,R,N,I,G,E,"A,G",A,,0,,0,,False,Wild-type / no ns change
+PR0141-C,T,CVIET,I,R,N,L,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+PR0142-C,T,CVIET,I,R,N,I,"G,A","K,E","A,G",A,,0,,0,,False,Wild-type / no ns change
+PR0143-C,T,CVIET,N,"C,R",N,I,"G,A",E,A,A,,0,,0,,False,Wild-type / no ns change
+PR0144-C,T,CVIET,I,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+PR0145-C,T,CVIET,N,R,N,L,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+PR0146-C,"K,T","CVMNK,CVIET","I,N",R,N,"L,I",G,E,A,A,,0,,0,,False,Wild-type / no ns change
+PR0147-C,T,CVIET,"I,N",R,N,"I,L",G,"K,E",A,A,,0,,0,,False,Wild-type / no ns change
+PR0148-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+PR0149-C,T,CVIET,"N,I",R,N,L,G,K,G,A,,-1,,0,,False,Wild-type / no ns change
+PR0150-C,T,CVIET,N,R,N,"I,L","A,G","K,E",A,A,,0,,0,,False,Wild-type / no ns change
+PR0151-C,T,CVIET,N,R,N,"L,I","G,A","E,K",A,A,,0,,0,,False,Wild-type / no ns change
+PR0153-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+PR0154-C,T,CVIET,I,R,N,L,G,K,G,A,,0,,0,,False,Wild-type / no ns change
+PR0155-C,T,CVIET,I,R,N,L,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+PR0156-C,T,CVIET,I,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+PR0157-C,T,CVIET,I,R,N,L,G,K,G,A,,0,,0,,False,Wild-type / no ns change
+PR0158-C,T,CVIET,I,R,N,L,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+PR0159-C,T,CVIET,N,R,N,L,G,E,G,A,,0,,0,,False,Wild-type / no ns change
+PR0160-C,T,CVIET,I,R,N,L,G,E,G,A,,0,,0,,False,Wild-type / no ns change
+PR0162-C,T,CVIET,N,R,N,I,"G,A","E,K",A,A,,0,,0,,False,Wild-type / no ns change
+PR0163-C,T,CVIET,I,R,N,L,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+PR0164-C,T,CVIET,N,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+PR0165-C,T,CVIET,N,R,N,"I,L",G,E,A,A,,0,,0,,False,Wild-type / no ns change
+PR0166-C,T,CVIET,N,R,N,I,G,"E,K",A,A,,0,,0,,False,Wild-type / no ns change
+PV0243-Cx2,T,CVIET,I,R,N,I,G,E,A,S,V568G,0,,0,,True,K13 mutation present
+PV0244-C,"T,K","CVIDT,CVMNK","I,N",R,N,I,G,E,G,A,P553L,0,,0,,True,K13 mutation present
+PV0245-Cx2,T,CVIET,I,R,N,L,A,K,A,A,,0,,0,,False,Wild-type / no ns change
+PV0246-C,T,CVIET,I,R,N,I,G,E,A,A,C580Y,0,,0,,True,K13 mutation present
+PV0247-Cx2,T,CVIET,I,R,N,I,G,K,A,A,,0,PfMDR1_dup_08,0,,False,Wild-type / no ns change
+PV0248-C,T,CVIET,I,R,N,I,"A,G","K,E",A,A,,0,,0,,False,Wild-type / no ns change
+PV0249-Cx,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,PfPlasmepsin_1,False,Wild-type / no ns change
+PV0250-C,T,CVIET,I,R,N,I,A,K,A,A,,0,,0,,False,Wild-type / no ns change
+PV0251-C,T,CVIDT,I,R,N,I,G,N,G,A,Y493H,0,,0,,True,K13 mutation present
+PV0252-C,"T,K","CVIET,CVMNK",I,R,N,I,"G,A",K,A,A,,0,,0,,False,Wild-type / no ns change
+PV0254-C,T,CVIDT,I,R,N,L,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+PV0256-C,T,"CVIET,CVIDT",I,R,N,L,"G,A",K,A,A,,0,,0,,False,Wild-type / no ns change
+PV0257-C,T,CVIET,"N,I",R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+PV0258-C,K,CVMNK,I,R,N,I,G,N,G,A,,0,,0,,False,Wild-type / no ns change
+PV0259-C,T,CVIET,I,R,N,I,G,K,A,A,C580Y,0,,0,,True,K13 mutation present
+PV0261-C,T,CVIET,I,R,N,I,A,K,A,A,,0,,0,,False,Wild-type / no ns change
+PV0262-C,T,CVIET,I,R,N,L,G,E,A,S,I543T,0,,0,,True,K13 mutation present
+PV0263-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+PV0264-C,T,"CVIET,CVIDT",I,R,N,I,G,"K,E",A,A,y493h,0,,0,,True,K13 mutation present
+PV0265-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+PV0266-C,T,"CVIET,CVIDT",I,R,N,L,G,E,A,A,R539T,1,PfMDR1_dup_13,0,,True,K13 mutation present
+PV0267-C,T,CVIDT,I,R,N,I,G,K,A,A,Y493H,0,,0,PfPlasmepsin_1,True,K13 mutation present
+PV0268-C,T,CVIET,I,R,N,I,G,"K,E",A,A,,0,,0,,False,Wild-type / no ns change
+PV0269-C,T,CVIDT,I,R,N,I,G,K,A,A,Y493H,0,,0,,True,K13 mutation present
+PV0270-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+PV0271-C,T,CVIET,I,R,N,I,"A,G",K,A,A,,0,,0,,False,Wild-type / no ns change
+PV0272-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+PV0273-C,T,CVIET,I,R,N,I,G,"K,E",A,"A,S",,0,PfMDR1_dup_13,0,,False,Wild-type / no ns change
+PV0274-C,T,CVIDT,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+PV0276-C,T,"CVIET,CVIDT",I,R,N,I,"A,G",K,A,A,,0,,0,,False,Wild-type / no ns change
+PV0277-C,T,CVIET,I,R,N,L,G,E,A,A,R539T,1,PfMDR1_dup_13,0,,True,K13 mutation present
+PV0278-C,T,CVIET,I,R,N,L,G,E,A,A,R539T,1,PfMDR1_dup_13,0,,True,K13 mutation present
+PV0279-C,T,CVIDT,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+PV0280-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+PV0281-C,T,CVIDT,I,R,N,I,G,"N,E*","G,A",A,p553l,0,PfMDR1_dup_13,0,,True,K13 mutation present
+PV0282-C,T,CVIET,I,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+PV0283-C,T,CVIET,I,R,N,L,G,E,A,S,I543T,0,,0,,True,K13 mutation present
+PV0284-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+PV0285-C,T,CVIET,I,R,N,I,G,N,G,A,R539T,1,PfMDR1_dup_07,0,,True,K13 mutation present
+PV0286-C,T,CVIET,I,R,N,I,G,N,G,A,R539T,1,PfMDR1_dup_07,0,,True,K13 mutation present
+PV0287-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,PfPlasmepsin_1,False,Wild-type / no ns change
+PV0288-C,T,CVIET,I,R,N,I,G,K,A,A,C580Y,0,,0,,True,K13 mutation present
+PV0289-C,T,CVIDT,I,R,N,I,A,K,A,A,,0,,0,,False,Wild-type / no ns change
+PV0290-C,T,CVIET,I,R,N,I,G,K,A,A,C580Y,0,,0,,True,K13 mutation present
+PV0291-C,T,CVIET,I,R,N,"I,L",G,K,A,A,,0,,0,,False,Wild-type / no ns change
+PV0292-C,T,CVIET,I,R,N,L,G,E,A,S,I543T,0,,0,PfPlasmepsin_1,True,K13 mutation present
+PV0293-C,T,CVIDT,I,R,N,I,"G,A",K,A,A,,0,,0,,False,Wild-type / no ns change
+PV0294-C,T,CVIDT,I,R,N,I,"A,G",K,A,A,,0,,0,,False,Wild-type / no ns change
+PV0295-C,T,CVIDT,N,R,N,L,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+PV0296-C,T,CVIET,I,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+PV0297-C,T,CVIDT,I,R,N,I,G,N,G,A,,0,,0,,False,Wild-type / no ns change
+PV0298-C,T,CVIDT,I,R,N,I,A,K,A,A,,0,,0,,False,Wild-type / no ns change
+PV0299-C,T,CVIET,I,R,N,L,G,E,A,S,I543T,0,,0,,True,K13 mutation present
+PV0300-C,T,CVIET,I,R,N,L,G,E,A,S,I543T,0,,0,,True,K13 mutation present
+PV0301-C,T,CVIET,I,R,N,I,A,K,A,A,,0,,0,,False,Wild-type / no ns change
+PV0302-C,T,CVIDT,I,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+PV0303-C,T,"CVIET,CVIDT*",I,R,N,L,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+PV0304-C,T,CVIET,I,R,N,I,A,K,A,A,,0,,0,,False,Wild-type / no ns change
+PV0305-C,T,CVIDT,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+PV0306-C,T,CVIET,I,R,N,I,G,K,G,A,C580Y,0,,0,,True,K13 mutation present
+PV0308-Cx,K,CVMNK,N,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+PV0309-C,T,CVIET,I,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+PV0310-C,T,CVIDT,I,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+PV0311-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+PV0312-C,T,CVIET,I,R,N,L,G,E,A,S,I543T,0,,0,,True,K13 mutation present
+PV0313-C,T,CVIDT,I,R,N,I,G,K,G,A,,0,PfMDR1_dup_15,0,,False,Wild-type / no ns change
+PV0314-C,T,CVIDT,I,R,N,I,A,K,A,A,,0,,0,,False,Wild-type / no ns change
+PV0315-Cx,T,CVIDT,I,R,N,I,A,K,A,A,,0,PfMDR1_dup_22,0,,False,Wild-type / no ns change
+PV0317-C,T,CVIET,I,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+PV0318-C,T,CVIET,I,R,N,L,G,E,A,S,I543T,0,,0,,True,K13 mutation present
+PV0319-C,T,CVIET,I,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+PV0320-C,T,CVIET,I,R,N,L,G,E,A,S,I543T,0,,0,,True,K13 mutation present
+PV0321-C,T,CVIET,I,R,N,I,G,E,A,A,P667L,0,,0,,True,K13 mutation present
+PV0322-C,T,CVIET,I,R,N,L,G,E,A,S,I543T,0,,0,,True,K13 mutation present
+PV0323-C,T,"CVIDT,CVIET*",I,R,N,I,"A,G","K,E",A,"A,S",,0,,0,,False,Wild-type / no ns change
+PV0324-C,T,CVIET,I,R,N,L,G,E,A,S,I543T,0,,0,PfPlasmepsin_1,True,K13 mutation present
+PV0325-C,T,CVIDT,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+PV0326-C,T,CVIDT,I,R,N,I,A,K,A,A,,0,,0,,False,Wild-type / no ns change
+PV0328-C,T,CVIDT,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+PV0329-C,T,CVIDT,I,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+PV0330-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+PV0331-Cx,T,CVIDT,I,R,N,I,A,K,A,A,,0,,0,,False,Wild-type / no ns change
+PV0333-C,T,CVIDT,I,R,N,I,A,K,A,A,C580Y,0,,0,,True,K13 mutation present
+PV0335-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+PV0336-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+PV0337-C,"T,K","CVIET,CVMNK",I,R,N,I,G,"N,E","A,G",A,,0,,0,,False,Wild-type / no ns change
+PV0338-C,"T,K","CVIET,CVMNK",I,R,N,I,G,"E,N*","A,G",A,,0,,0,,False,Wild-type / no ns change
+PV0339-C,T,CVIDT,I,R,N,I,G,E,G,A,P553L,0,,0,,True,K13 mutation present
+PV0340-C,T,CVIDT,I,R,N,I,G,N,G,A,Y493H,0,,0,,True,K13 mutation present
+PV0343-C,T,CVIET,I,R,N,I,A,K,A,A,C580Y,0,,0,,True,K13 mutation present
+PV0344-C,T,CVIET,I,R,N,L,G,E,A,S,I543T,0,,0,,True,K13 mutation present
+PV0345-C,T,CVIET,I,R,N,L,G,E,A,A,R539T,1,PfMDR1_dup_13,0,,True,K13 mutation present
+PV0347-C,T,CVIDT,I,R,N,I,A,K,A,A,,0,,0,,False,Wild-type / no ns change
+PV0355-C,T,CVIET,I,R,N,L,G,E,A,S,I543T,0,,0,,True,K13 mutation present
+PV0358-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QC0164-C,T,CVIET,I,R,N,L,G,E,"G,A",A,,0,,0,,False,Wild-type / no ns change
+QC0165-C,T,CVIET,I,R,N,I,G,E,A,A,P441L,0,PfMDR1_dup_01,0,,True,K13 mutation present
+QC0166-C,T,CVIET,I,R,N,L,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+QC0167-C,T,CVIET,I,R,N,L,G,"E,N","A,G",A,,0,,0,,False,Wild-type / no ns change
+QC0168-C,T,CVIET,I,R,N,L,G,E,G,A,,0,,0,,False,Wild-type / no ns change
+QC0169-C,T,CVIET,I,R,N,L,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+QC0170-C,T,CVIET,N,R,N,L,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+QC0171-C,T,CVIET,N,R,N,L,G,E,G,A,,0,,0,,False,Wild-type / no ns change
+QC0172-C,T,CVIET,I,R,N,L,G,E,G,A,,0,,0,,False,Wild-type / no ns change
+QC0173-C,T,CVIET,I,R,N,L,G,E,A,A,F446I,0,,0,,True,K13 mutation present
+QC0174-C,T,CVIET,I,R,N,L,G,E,"G,A",A,,0,,0,,False,Wild-type / no ns change
+QC0175-C,T,CVIET,I,R,N,L,G,E,A,A,F446I,0,,0,,True,K13 mutation present
+QC0176-C,T,CVIET,I,R,N,L,G,E,G,A,,0,,0,,False,Wild-type / no ns change
+QC0177-C,T,CVIET,I,R,N,L,G,E,G,A,,1,PfMDR1_dup_06,0,,False,Wild-type / no ns change
+QC0178-C,T,CVIET,N,R,N,L,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+QC0179-C,T,CVIET,"I,N",R,N,L,G,E,G,A,,0,,0,,False,Wild-type / no ns change
+QC0180-C,T,CVIET,I,R,N,L,G,E,A,A,,1,PfMDR1_dup_24,0,,False,Wild-type / no ns change
+QC0181-Cx,T,CVIET,I,R,N,L,G,E,A,A,P574L,0,,0,,True,K13 mutation present
+QC0182-C,T,CVIET,I,R,N,L,G,E,G,A,,0,,0,,False,Wild-type / no ns change
+QC0183-C,T,CVIET,I,R,N,L,G,E,G,A,,0,,0,,False,Wild-type / no ns change
+QC0184-C,T,CVIET,I,R,N,L,G,E,G,A,R561H,0,,0,,True,K13 mutation present
+QC0185-C,T,CVIET,I,R,N,L,G,E,G,A,R561H,0,,0,,True,K13 mutation present
+QC0186-C,T,CVIET,I,R,N,I,G,E,A,A,p441l,0,,0,,True,K13 mutation present
+QC0187-C,T,CVIET,I,R,N,L,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+QC0188-C,T,CVIET,I,R,N,L,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QC0189-C,T,CVIET,I,R,N,L,G,E,G,A,,0,,0,,False,Wild-type / no ns change
+QC0193-C,T,CVIET,I,R,N,L,G,E,G,A,,1,PfMDR1_dup_06,0,,False,Wild-type / no ns change
+QC0194-C,T,CVIET,I,R,N,L,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+QC0195-C,T,CVIET,I,R,N,L,G,E,G,A,,1,PfMDR1_dup_06,0,,False,Wild-type / no ns change
+QC0196-C,T,CVIET,I,R,N,L,G,E,G,A,,0,,0,,False,Wild-type / no ns change
+QC0198-C,T,CVIET,I,R,N,L,G,E,G,A,,0,,0,,False,Wild-type / no ns change
+QC0199-C,T,CVIET,I,R,N,L,G,E,"A,G",A,f446i,0,,0,,True,K13 mutation present
+QC0200-C,T,CVIET,"N,I",R,N,L,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+QC0201-C,T,CVIET,I,R,N,L,G,E,G,A,K438N,0,,0,,True,K13 mutation present
+QC0204-C,T,CVIET,I,R,N,L,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+QC0205-C,T,CVIET,I,R,N,L,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+QC0206-C,T,CVIET,I,R,N,L,G,N,G,A,G449A,0,,0,,True,K13 mutation present
+QC0207-C,T,CVIET,I,R,N,L,G,E,A,A,,1,PfMDR1_dup_13,0,,False,Wild-type / no ns change
+QC0209-C,T,CVIET,"I,N",R,N,I,G,E,G,A,P441L,0,,0,,True,K13 mutation present
+QC0210-C,T,CVIET,I,R,N,L,G,N,G,A,G449A,0,,0,,True,K13 mutation present
+QC0211-C,T,CVIET,I,R,N,L,G,E,A,A,,1,PfMDR1_dup_13,0,,False,Wild-type / no ns change
+QC0212-C,T,CVIET,I,R,N,L,G,E,"G,A",A,,0,,0,,False,Wild-type / no ns change
+QC0213-C,T,CVIET,I,R,N,L,G,E,G,A,F446I,1,PfMDR1_dup_07,0,,True,K13 mutation present
+QC0214-C,T,CVIET,I,R,N,I,G,E,A,A,P441L,0,,0,,True,K13 mutation present
+QC0215-C,T,CVIET,I,R,N,L,G,E,G,A,,0,,0,,False,Wild-type / no ns change
+QC0219-C,T,CVIET,I,R,N,L,G,E,G,A,M476I,0,,0,,True,K13 mutation present
+QC0220-C,T,CVIET,N,R,N,L,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+QC0221-C,T,CVIET,I,R,N,L,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+QC0222-C,T,CVIET,N,R,N,L,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+QC0223-C,T,CVIET,I,R,N,I,G,E,A,A,P441L,0,,0,,True,K13 mutation present
+QC0225-C,T,CVIET,I,R,N,L,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+QC0227-C,T,CVIET,I,R,N,L,G,E,G,A,,0,,0,,False,Wild-type / no ns change
+QC0228-C,T,CVIET,I,R,N,L,G,E,G,A,,0,,0,,False,Wild-type / no ns change
+QC0229-C,T,CVIET,I,R,N,L,G,E,"A,G",A,,1,PfMDR1_dup_04,0,,False,Wild-type / no ns change
+QC0230-C,T,CVIET,I,R,N,L,G,E,G,A,,0,,0,,False,Wild-type / no ns change
+QC0231-C,T,CVIET,I,R,N,L,G,E,A,A,P574L,0,,0,,True,K13 mutation present
+QC0232-C,T,CVIET,I,R,N,L,G,E,G,A,,0,,0,,False,Wild-type / no ns change
+QC0233-C,T,CVIET,I,R,N,L,G,E,G,A,,0,,0,,False,Wild-type / no ns change
+QC0235-C,T,CVIET,I,R,N,I,G,E,G,A,,0,,0,,False,Wild-type / no ns change
+QC0239-C,T,CVIET,I,R,N,L,G,E,G,A,,0,,0,,False,Wild-type / no ns change
+QC0242-C,T,CVIET,N,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+QC0243-C,T,CVIET,I,R,N,L,G,E,G,A,,0,,0,,False,Wild-type / no ns change
+QC0244-C,T,CVIET,I,R,N,L,G,E,G,A,,0,,0,,False,Wild-type / no ns change
+QC0245-C,T,CVIET,I,R,N,L,G,E,G,A,,0,,0,,False,Wild-type / no ns change
+QC0246-C,T,CVIET,I,R,N,L,G,E,G,A,,0,,0,,False,Wild-type / no ns change
+QC0248-C,T,CVIET,N,R,N,L,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+QC0250-C,T,CVIET,N,R,N,I,G,K,G,A,R561H,0,,0,,True,K13 mutation present
+QC0251-C,T,CVIET,I,R,N,L,G,E,G,A,,0,,0,,False,Wild-type / no ns change
+QC0253-C,T,CVIET,I,R,N,L,G,E,"A,G",A,,0,,0,,False,Wild-type / no ns change
+QC0254-C,T,CVIET,I,R,N,L,G,E,G,A,,0,,0,,False,Wild-type / no ns change
+QC0255-C,T,CVIET,I,R,N,L,G,E,G,A,,0,,0,,False,Wild-type / no ns change
+QC0256-C,T,CVIET,N,R,N,L,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+QC0257-C,T,CVIET,I,R,N,L,G,E,G,A,,0,,0,,False,Wild-type / no ns change
+QC0258-C,T,CVIET,I,R,N,I,G,E,G,A,P574L,1,PfMDR1_dup_27,0,,True,K13 mutation present
+QC0259-C,T,CVIET,I,R,N,I,G,E,G,A,P574L,1,PfMDR1_dup_27,0,,True,K13 mutation present
+QC0260-C,T,CVIET,I,R,N,I,G,E,G,A,P574L,0,PfMDR1_dup_27,0,,True,K13 mutation present
+QC0261-C,T,CVIET,I,R,N,I,G,E,G,A,P574L,1,PfMDR1_dup_27,0,,True,K13 mutation present
+QC0262-C,T,CVIET,I,R,N,I,G,E,G,A,P574L,1,PfMDR1_dup_27,0,,True,K13 mutation present
+QC0263-C,T,CVIET,I,R,N,I,G,E,G,A,P574L,1,PfMDR1_dup_27,0,,True,K13 mutation present
+QC0264-C,T,CVIET,I,R,N,I,G,E,G,A,P574L,1,PfMDR1_dup_27,0,,True,K13 mutation present
+QC0266-C,T,CVIET,I,R,N,I,G,E,G,A,P574L,1,PfMDR1_dup_27,0,,True,K13 mutation present
+QC0267-C,T,CVIET,I,R,N,L,G,E,G,A,,0,,0,,False,Wild-type / no ns change
+QC0268-C,T,CVIET,I,R,N,I,G,E,G,A,P574L,0,,0,,True,K13 mutation present
+QC0275-C,T,CVIET,I,R,N,L,G,E,A,A,F446I,1,PfMDR1_dup_26,0,,True,K13 mutation present
+QC0276-C,T,CVIET,I,R,N,L,G,E,G,A,P574L,0,,0,,True,K13 mutation present
+QC0277-C,T,CVIET,I,R,N,I,G,E,A,A,F446I,0,,0,,True,K13 mutation present
+QC0278-C,T,CVIET,N,R,N,L,G,E,A,A,F446I,0,,0,,True,K13 mutation present
+QC0279-C,T,CVIET,I,R,N,L,G,E,A,A,A676D,0,,0,,True,K13 mutation present
+QC0281-C,T,CVIET,I,R,N,L,G,E,A,A,F446I,0,,0,,True,K13 mutation present
+QC0282-C,T,CVIET,N,R,N,L,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+QC0283-C,T,CVIET,I,R,N,I,G,E,A,A,F446I,0,,0,,True,K13 mutation present
+QC0284-C,T,CVIET,I,R,N,L,G,"E,N",A,A,f446i,0,,0,,True,K13 mutation present
+QC0285-C,T,CVIET,I,R,N,L,G,E,A,A,F446I,0,,0,,True,K13 mutation present
+QC0287-C,T,CVIET,I,R,N,"L,I",G,E,G,A,f446i,0,,0,,True,K13 mutation present
+QC0289-C,T,CVIET,I,R,N,L,G,E,"A,G",A,F446I,0,,0,,True,K13 mutation present
+QC0295-C,T,CVIET,N,R,N,L,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+QC0296-C,T,CVIET,I,R,N,I,G,E,G,A,F446I,0,,0,,True,K13 mutation present
+QC0297-C,T,CVIET,I,R,N,L,G,N,G,A,P443S,0,,0,,True,K13 mutation present
+QC0298-C,T,CVIET,I,R,N,L,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+QC0299-C,T,CVIET,N,R,N,L,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+QC0300-C,T,CVIET,I,R,N,L,G,N,A,A,F446I,0,,0,,True,K13 mutation present
+QC0301-C,T,CVIET,"I,N",R,N,L,G,E,A,A,f446i,0,,0,,True,K13 mutation present
+QC0302-C,T,CVIET,N,R,N,L,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+QC0303-C,T,CVIET,I,R,N,L,G,E,A,A,f446i,0,,0,,True,K13 mutation present
+QC0305-C,T,CVIET,I,R,N,I,G,E,G,A,F446I,0,,0,,True,K13 mutation present
+QC0306-C,T,CVIET,N,R,N,L,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+QC0307-C,T,CVIET,I,R,N,L,G,E,A,A,F446I,0,,0,,True,K13 mutation present
+QC0308-C,T,CVIET,I,R,N,L,G,E,A,A,F446I,0,,0,,True,K13 mutation present
+QC0309-C,T,CVIET,I,R,N,L,G,E,G,A,F446I,0,,0,,True,K13 mutation present
+QC0311-C,T,CVIET,I,R,N,L,G,E,"A,G",A,f446i,0,,0,,True,K13 mutation present
+QC0313-C,T,CVIET,I,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+QC0314-C,T,CVIET,N,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+QC0318-C,T,CVIET,N,R,N,L,G,E,A,A,F446I,0,,0,,True,K13 mutation present
+QC0319-C,T,CVIET,I,R,N,L,G,E,G,A,,0,,0,,False,Wild-type / no ns change
+QC0320-C,T,CVIET,I,R,N,L,G,K,G,A,,0,,0,,False,Wild-type / no ns change
+QC0321-C,T,CVIET,I,R,N,L,G,K,G,A,,0,,0,,False,Wild-type / no ns change
+QC0322-C,T,CVIET,I,R,N,L,G,E,A,A,F446I,0,,0,,True,K13 mutation present
+QC0323-C,T,CVIET,I,R,N,L,G,K,G,A,,0,,0,,False,Wild-type / no ns change
+QC0324-C,T,CVIET,I,R,N,I,G,E,A,A,f446i,0,,0,,True,K13 mutation present
+QC0325-C,T,CVIET,I,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+QC0326-C,T,CVIET,I,R,N,L,G,E,G,A,G538V,0,,0,,True,K13 mutation present
+QC0327-C,T,CVIET,I,R,N,L,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+QC0328-C,T,CVIET,I,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+QC0329-C,T,CVIET,I,R,N,L,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+QC0330-C,T,CVIET,I,R,N,L,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+QC0331-C,T,CVIET,N,R,N,L,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+QC0332-C,T,CVIET,N,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+QC0333-C,T,CVIET,I,R,N,L,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+QC0334-C,T,CVIET,N,R,N,L,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+QC0335-C,K,CVMNK,I,R,N,"I,L",G,E,A,A,f446i,1,PfMDR1_dup_25,0,,True,K13 mutation present
+QC0336-C,T,CVIET,I,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+QC0337-C,T,CVIET,"N,I",R,N,L,G,E,A,A,f446i,0,,0,,True,K13 mutation present
+QC0338-C,K,CVMNK,I,R,N,L,G,E,A,A,f446i,0,,0,,True,K13 mutation present
+QC0339-C,T,CVIET,N,R,N,L,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+QC0340-C,T,CVIET,N,R,N,L,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+QC0341-C,T,CVIET,N,R,N,L,G,N,A,A,,0,,0,,False,Wild-type / no ns change
+QC0342-C,T,CVIET,I,R,N,L,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+QC0343-C,T,CVIET,N,R,N,L,G,N,A,A,,0,,0,,False,Wild-type / no ns change
+QC0344-C,T,CVIET,N,R,N,L,G,N,A,A,,0,,0,,False,Wild-type / no ns change
+QC0345-C,T,CVIET,I,R,N,L,G,K,G,A,,0,,0,,False,Wild-type / no ns change
+QC0346-C,T,CVIET,I,R,N,L,G,K,G,A,,0,,0,,False,Wild-type / no ns change
+QC0347-C,T,CVIET,N,R,N,L,G,E,A,A,F446I,0,,0,,True,K13 mutation present
+QC0348-C,T,CVIET,I,R,N,L,G,E,G,A,F446I,0,,0,,True,K13 mutation present
+QC0349-C,T,CVIET,I,R,N,L,G,N,A,A,,0,,0,,False,Wild-type / no ns change
+QC0350-C,T,CVIET,I,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+QC0351-C,T,CVIET,I,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+QC0353-C,T,CVIET,I,R,N,L,G,E,A,A,F446I,0,,0,,True,K13 mutation present
+QC0354-C,T,CVIET,I,R,N,L,G,E,A,A,F446I,0,,0,,True,K13 mutation present
+QC0357-C,T,CVIET,I,R,N,L,G,K,G,A,,0,,0,,False,Wild-type / no ns change
+QC0358-C,T,CVIET,N,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+QC0359-C,T,CVIET,I,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+QC0362-C,K,CVMNK,N,R,N,L,G,E,G,A,,0,,0,,False,Wild-type / no ns change
+QC0363-C,T,CVIET,I,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+QC0364-C,T,CVIET,I,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+QC0365-C,T,CVIET,I,R,N,L,G,E,A,A,F446I,0,,0,,True,K13 mutation present
+QC0366-C,T,CVIET,I,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+QC0367-C,T,CVIET,N,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+QC0368-C,T,CVIET,N,R,N,L,G,N,A,A,,0,,0,,False,Wild-type / no ns change
+QC0369-C,T,CVIET,N,R,N,L,G,I,A,A,,0,,0,,False,Wild-type / no ns change
+QC0370-C,T,CVIET,N,R,N,L,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+QC0372-C,T,CVIET,N,R,N,L,G,E,A,A,F446I,0,,0,,True,K13 mutation present
+QE0392-C,T,CVIDT,I,R,N,I,G,K,A,A,,0,,0,PfPlasmepsin_1,False,Wild-type / no ns change
+QE0393-Cx,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QE0395-C,T,CVIET,N,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QE0396-C,T,"CVIET,CVIDT*","I,N",R,N,I,"A,G",K,A,A,,0,,0,,False,Wild-type / no ns change
+QE0397-C,K,CVMNK,N,R,N,I,A,K,A,A,,0,,0,,False,Wild-type / no ns change
+QE0398-C,T,CVIET,N,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QE0399-C,T,CVIET,I,R,N,I,G,E,A,A,,0,PfMDR1_dup_13,0,,False,Wild-type / no ns change
+QE0400-C,T,CVIDT,I,R,N,I,A,K,A,A,,0,,0,,False,Wild-type / no ns change
+QE0401-C,K,CVMNK,I,R,N,I,A,K,A,A,,0,,0,,False,Wild-type / no ns change
+QE0402-C,T,CVIET,I,R,N,I,"G,A","E,K",A,A,,0,,0,,False,Wild-type / no ns change
+QE0403-Cx,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QE0404-C,T,CVIDT,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QE0405-Cx,T,CVIET,I,R,N,I,A,K,A,A,,0,,0,,False,Wild-type / no ns change
+QE0407-C,T,"CVIDT,CVIET",I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QE0408-C,T,CVIDT,"I,N",R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QE0409-C,T,CVIET,I,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+QE0410-C,T,"CVIET,CVIDT",I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QE0411-C,T,CVIDT,"I,N",R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QE0412-C,T,CVIET,I,R,N,I,A,K,A,A,,0,,0,,False,Wild-type / no ns change
+QE0413-C,T,"CVIET,CVIDT",I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QE0414-C,T,CVIET,I,R,N,I,A,K,A,A,,0,,0,,False,Wild-type / no ns change
+QE0415-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QE0416-C,T,"CVIET,CVIDT",I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QE0417-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QE0418-C,T,CVIDT,N,R,N,I,A,K,A,A,,0,,0,,False,Wild-type / no ns change
+QE0419-C,T,CVIET,I,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+QE0420-C,T,CVIDT,"I,N",R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QE0421-C,T,CVIET,"I,N",R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QE0422-C,T,CVIDT,I,R,N,I,G,"E,K",A,A,,0,,0,,False,Wild-type / no ns change
+QE0423-C,T,CVIET,N,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+QE0424-C,T,CVIDT,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QE0425-C,T,"CVIET,CVIDT",I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QE0426-C,T,CVIDT,I,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+QE0427-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QE0428-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QE0429-C,T,CVIDT,I,R,N,I,G,E,A,A,R539T,0,,0,,True,K13 mutation present
+QE0430-C,T,CVIDT,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QE0431-C,T,CVIDT,I,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+QE0432-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QE0433-C,T,CVIET,N,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QE0434-C,T,CVIDT,N,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QE0435-C,T,CVIDT,I,R,N,I,"A,G",K,A,A,,0,,0,,False,Wild-type / no ns change
+QE0436-C,T,CVIET,N,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+QE0437-C,T,CVIET,I,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+QE0438-C,T,CVIET,I,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+QE0439-C,T,CVIDT,I,R,N,I,"A,G","K,E",A,A,,0,,0,,False,Wild-type / no ns change
+QE0440-C,T,CVIET,I,R,N,I,A,K,A,A,,0,,0,,False,Wild-type / no ns change
+QE0441-C,T,CVIET,I,R,N,I,"G,A",E,A,A,,0,,0,,False,Wild-type / no ns change
+QE0442-C,T,CVIDT,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QE0443-C,T,CVIDT,I,R,N,I,A,K,A,A,,0,,0,,False,Wild-type / no ns change
+QE0444-C,T,CVIET,I,R,N,I,A,K,A,A,,0,,0,,False,Wild-type / no ns change
+QE0445-C,T,CVIET,"I,N",R,N,I,G,"K,E",A,A,,0,,0,,False,Wild-type / no ns change
+QE0446-C,T,CVIDT,"I,N",R,N,I,G,"E,K",A,A,,0,,0,,False,Wild-type / no ns change
+QE0447-C,T,CVIET,N,R,N,I,A,K,A,A,,0,,0,,False,Wild-type / no ns change
+QE0448-C,T,CVIDT,N,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QE0449-C,T,CVIDT,N,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QE0451-C,K,CVMNK,I,R,N,I,G,E,G,A,,0,,0,,False,Wild-type / no ns change
+QE0452-C,T,CVIET,I,R,N,I,A,K,A,A,,0,PfMDR1_dup_06,0,,False,Wild-type / no ns change
+QE0453-C,T,CVIET,I,R,N,I,G,N,G,A,,0,PfMDR1_dup_06,0,,False,Wild-type / no ns change
+QE0454-C,T,CVIDT,I,R,N,L,A,K,A,A,,0,,0,,False,Wild-type / no ns change
+QE0455-C,T,CVIDT,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QE0456-C,T,CVIET,N,R,N,I,G,E,A,A,R539T,0,,0,,True,K13 mutation present
+QE0457-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QE0458-C,T,CVIET,N,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+QE0459-C,K,CVMNK,N,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+QE0460-C,T,CVIET,N,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+QE0461-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QE0463-C,T,CVIET,N,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+QE0464-C,T,CVIDT,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QE0465-C,T,CVIDT,N,R,N,I,A,K,A,A,,0,,0,,False,Wild-type / no ns change
+QE0466-C,T,CVIET,"I,N",R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QE0467-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QE0468-C,T,CVIET,N,R,N,I,G,N,G,A,,0,,0,,False,Wild-type / no ns change
+QE0469-C,T,CVIET,I,R,N,I,"G,A",K,A,A,,0,,0,,False,Wild-type / no ns change
+QE0470-C,T,CVIDT,I,R,N,I,G,"K,E",A,"A,T",,0,,0,,False,Wild-type / no ns change
+QE0471-C,T,CVIET,N,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QE0472-C,T,CVIDT,I,R,N,I,A,K,A,A,,0,,0,,False,Wild-type / no ns change
+QE0474-C,T,CVIET,I,R,N,I,A,K,A,A,,0,,0,,False,Wild-type / no ns change
+QE0475-C,T,CVIET,I,R,N,I,G,N,G,A,,0,,0,,False,Wild-type / no ns change
+QE0476-C,T,CVIET,N,R,N,I,A,K,A,A,,0,,0,,False,Wild-type / no ns change
+QE0478-C,T,CVIET,I,R,N,I,A,K,A,A,,0,,0,,False,Wild-type / no ns change
+QE0479-C,T,CVIET,"N,I",R,N,I,G,K,A,"T,A",,0,,0,,False,Wild-type / no ns change
+QE0481-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QE0483-C,T,CVIDT,I,R,N,I,"G,A",K,A,A,,0,PfMDR1_dup_06,0,,False,Wild-type / no ns change
+QG0182-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0183-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0184-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0185-C,"K,T","CVMNK,CVIET",I,"C,R",N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0186-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0187-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0188-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0189-C,"T,K","CVIET,CVMNK",I,"R,C",N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0190-C,"K,T","CVMNK,CVIET",I,R,N,I,G,"E,K","G,A",A,,0,,0,,False,Wild-type / no ns change
+QG0191-C,"T,K","CVIET,CVMNK",I,"C,R",N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0192-C,K,CVMNK,"I,N",R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0193-C,K,CVMNK,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0194-C,"T,K","CVIET,CVMNK",I,"C,R",N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0195-C,K,CVMNK,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0196-C,"T,K","CVIET,CVMNK",I,"R,C",N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0197-C,"T,K","CVIET,CVMNK",I,"C,R",N,I,"A,G",K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0198-C,"T,K","CVIET,CVMNK",I,R,N,I,G,"K,E",A,A,,0,,0,,False,Wild-type / no ns change
+QG0200-C,K,CVMNK,I,C,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0201-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0202-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0203-C,"K,T","CVMNK,CVIET",I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0204-C,T,CVIET,I,R,N,I,G,E,G,A,,0,,0,,False,Wild-type / no ns change
+QG0205-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0206-C,T,CVIET,I,"R,C",N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0207-C,T,CVIET,I,C,N,I,G,K,A,A,a578s*,0,,0,,True,K13 mutation present
+QG0208-C,T,CVIET,I,C,N,I,A,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0209-C,T,CVIET,I,R,N,I,A,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0210-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0211-C,"K,T","CVMNK,CVMNT",I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0212-C,"T,K","CVIET,CVMNK",I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0213-C,"T,K","CVIET,CVMNK",I,"R,C",N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0214-C,K,CVMNK,I,"R,C",N,I,"G,A",K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0215-C,T,CVIET,I,C,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0216-C,K,CVMNK,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0217-C,"T,K","CVIET,CVMNK",I,"C,R",N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0218-C,T,CVIET,I,"R,C",N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0219-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0224-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0225-C,K,CVMNK,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0226-C,"T,K","CVIET,CVMNK",I,"R,C",N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0228-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0229-C,"T,K","CVIET,CVMNK",I,"C,R",N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0231-C,"K,T","CVMNK,CVIET",I,"C,R",N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0232-C,K,CVMNK,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0233-C,T,CVIET,I,C,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0234-C,T,CVIET,I,"C,R",N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0235-C,"K,T","CVMNK,CVIET",I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0236-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0237-C,T,CVIET,I,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+QG0238-C,"K,T","CVMNK,CVIET",I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0239-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0240-C,T,CVIET,I,"R,C",N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0241-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0243-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0244-C,"T,K","CVIET,CVMNK",I,R,N,I,G,"K,E","A,G",A,,0,,0,,False,Wild-type / no ns change
+QG0245-C,T,CVIET,I,R,N,I,A,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0246-C,K,CVMNK,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0247-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0248-C,T,CVIET,I,"R,C",N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0249-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0250-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0251-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0252-C,K,CVMNK,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0253-C,T,CVIET,I,R,N,I,G,K,A,A,q613e*,0,,0,,True,K13 mutation present
+QG0254-C,T,CVIET,I,R,N,I,G,K,A,A,q613e*,0,,0,,True,K13 mutation present
+QG0255-C,T,CVIET,I,R,N,I,A,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0256-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0257-C,T,CVIET,I,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+QG0258-C,K,CVMNK,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0259-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0260-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0261-C,K,CVMNK,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0262-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0263-C,T,CVIET,I,R,N,I,G,E,A,A,,0,,0,,False,Wild-type / no ns change
+QG0264-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0265-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0266-C,"K,T","CVMNK,CVIET",I,"R,C",N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0267-C,"K,T","CVMNK,CVIET",I,"R,C",N,I,"A,G",K,A,A,a557s,0,,0,,True,K13 mutation present
+QG0269-C,T,CVIET,I,C,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0270-C,"T,K","CVIET,CVMNK",I,R,N,I,A,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0271-C,T,CVIET,I,C,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0273-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0274-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0275-C,T,CVIET,I,R,N,I,G,E,G,A,,0,,0,,False,Wild-type / no ns change
+QG0276-C,T,CVIET,I,R,N,I,G,K,A,A,Q613E,0,,0,,True,K13 mutation present
+QG0277-C,K,CVMNK,N,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0278-C,"T,K","CVIET,CVMNK","N,I","C,R","S,N",I,G,K,A,A,s522c,0,,0,,True,K13 mutation present
+QG0279-C,K,CVMNK,I,"R,C",N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0280-C,"T,K","CVIET,CVMNK",I,R,N,I,G,"E,K",A,A,,0,,0,,False,Wild-type / no ns change
+QG0281-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0282-C,K,CVMNK,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0284-C,"T,K","CVIET,CVMNK",I,R,N,I,"G,A","K,E",A,A,,0,,0,,False,Wild-type / no ns change
+QG0285-C,T,CVIET,I,"C,R",N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0286-C,K,CVMNK,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0287-C,T,CVIET,I,C,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0288-C,"T,K","CVIET,CVMNK",I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0289-C,"T,K","CVIET,CVMNK",I,R,N,I,G,"E,K","G,A",A,a578s*,0,,0,,True,K13 mutation present
+QG0290-C,T,CVIET,I,R,N,I,A,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0291-C,K,CVMNK,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0292-C,K,CVMNK,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0293-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0294-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0295-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0296-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0297-C,K,CVMNK,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0298-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0299-C,K,CVMNK,I,C,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QG0300-C,K,CVMNK,I,R,N,I,A,K,A,A,,0,,0,,False,Wild-type / no ns change
+QJ0001-C,T,CVIET,I,R,N,I,G,K,A,S,,0,,0,,False,Wild-type / no ns change
+QJ0002-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QJ0003-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QJ0004-C,T,CVIET,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
+QJ0005-C,K,CVMNK,I,R,N,I,G,K,A,A,,0,,0,,False,Wild-type / no ns change
